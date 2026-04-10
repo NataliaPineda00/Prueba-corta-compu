@@ -1,0 +1,81 @@
+body {
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/003/127/954/small/abstract-template-blue-background-white-squares-free-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h5 {
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+}
+
+p {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.usuario-focus {
+    font-family: arial;
+    font-size: 30px;
+    border-radius: 12px;
+    border-color:darkolivegreen;
+    padding: 15px;
+    width: 400px;
+}
+
+
+.email-focus {
+    font-family: arial;
+    font-size: 30px;
+    border-radius: 12px;
+    border-color:darkolivegreen;
+    padding: 15px;
+    width: 400px;
+}
+
+.password-focus {
+    font-family: arial;
+    font-size: 30px;
+    border-radius: 12px;
+    border-color:darkolivegreen;
+    padding: 15px;
+    width: 400px;
+}
+
+.boton1 {
+    background-color: rgb(2, 2, 29);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    border-radius: 45px;
+    border: 0px;
+    padding: 15px;
+    width: 450px;
+}
+
+.texto1:first-child {
+    color: #2962ac;
+    text-decoration: underline;
+}
+
+.texto2:hover {
+    color: #002350;
+    text-decoration: underline;
+}
+
+.texto3:hover {
+    color: #002350;
+    text-decoration: underline;
+}
+
+.texto4:hover {
+    color: #002350;
+    text-decoration: underline;
+}
+
+.texto5:last-child {
+     color: #2962ac;
+    text-decoration: underline;
+}
